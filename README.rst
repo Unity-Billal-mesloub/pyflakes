@@ -60,7 +60,7 @@ Share your feedback and ideas: `subscribe to the mailing-list
 Contributing
 ------------
 
-Issues are tracked on `GitHub <https://github.com/PyCQA/pyflakes/issues>`_.
+Issues are tracked on `GitHub <https://github.com/Unity-Billal-mesloub/pyflakes/issues>`_.
 
 Patches may be submitted via a `GitHub pull request`_.
 If you are comfortable doing so, please `rebase your changes`_
@@ -71,17 +71,17 @@ rebase your commits for you.
 
 All changes should include tests and pass flake8_.
 
-.. image:: https://github.com/PyCQA/pyflakes/workflows/Test/badge.svg
-   :target: https://github.com/PyCQA/pyflakes/actions
+.. image:: https://github.com/Unity-Billal-mesloub/pyflakes/workflows/Test/badge.svg
+   :target: https://github.com/Unity-Billal-mesloub/pyflakes/actions
    :alt: GitHub Actions build status
 
 .. _Pylint: https://pylint.pycqa.org/
 .. _flake8: https://pypi.org/project/flake8/
 .. _`PEP 8`: https://www.python.org/dev/peps/pep-0008/
 .. _`rebase your changes`: https://git-scm.com/book/en/v2/Git-Branching-Rebasing
-.. _`GitHub pull request`: https://github.com/PyCQA/pyflakes/pulls
+.. _`GitHub pull request`: https://github.com/Unity-Billal-mesloub/pyflakes/pulls
 
 Changelog
 ---------
 
-Please see `NEWS.rst <https://github.com/PyCQA/pyflakes/blob/main/NEWS.rst>`_.
+Please see `NEWS.rst <https://github.com/Unity-Billal-mesloub/pyflakes/blob/main/NEWS.rst>`_.
